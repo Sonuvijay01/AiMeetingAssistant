@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <h1>⚡ AI Meeting Assistant</h1>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>AI Meeting Assistant</h1>
+
+  <div class="buttons">
+    <button onclick="startRecording()">Start Recording</button>
+    <button onclick="stopRecording()">Stop Recording</button>
+  </div>
+
+  <textarea id="transcript" placeholder="Transcript will appear here..."></textarea>
+
+  <button class="summary-btn" onclick="generateSummary()">Generate Summary</button>
+
+  <textarea id="summary" placeholder="Summary will appear here..."></textarea>
+
+  <button class="download-btn" onclick="downloadPDF()">Download PDF</button>
+</div>
+
+<script src="/script.js"></script>
+</body>
+</html>
